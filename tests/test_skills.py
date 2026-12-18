@@ -1,4 +1,4 @@
-"""brandos-skills checks: frontmatter lint, no dangling file references, F15/F25/F30/F34 content."""
+"""keymaker-skills checks: frontmatter lint, no dangling file references, F15/F25/F30/F34 content."""
 import re
 import sys
 import tempfile

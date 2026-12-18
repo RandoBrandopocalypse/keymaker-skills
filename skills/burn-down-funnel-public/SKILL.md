@@ -1,6 +1,6 @@
 ---
 name: burn-down-funnel-public
-description: Use when the user asks to plan, prioritize, or triage tasks, projects, or new ideas. Compresses scattered projects into your own funnels, then 3 pillars and 1 focus, extracts each project's kernel, and burns tasks down with exactly one owner each.
+description: "Use when the user asks to plan, prioritize, or triage tasks, projects, or new ideas. Compresses scattered projects into your own funnels, then 3 pillars and 1 focus, extracts each project's kernel, and burns tasks down with exactly one owner each."
 ---
 
 # Burn-Down Funnel
