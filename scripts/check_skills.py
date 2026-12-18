@@ -127,6 +127,9 @@ def run(root: Path) -> list[str]:
 
 def main(argv=None) -> int:
     argv = sys.argv[1:] if argv is None else argv
+    if argv and argv[0] in ("-h", "--help"):
+        print(__doc__.strip())
+        return 0
     root = Path(argv[0]) if argv else Path(__file__).resolve().parents[1]
     errs = run(root)
     for e in errs:

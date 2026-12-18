@@ -1,0 +1,526 @@
+{
+  "name": "bstack-kit",
+  "schema_version": "1.0",
+  "license": "MIT",
+  "counts": {
+    "skills": 43,
+    "scripts": 33,
+    "routines": 1,
+    "playbooks": 2
+  },
+  "entrypoints": {
+    "verify": "scripts/test_kit.sh",
+    "scrub": "scripts/scrub-check.sh",
+    "index": "scripts/sync_skills_index.py"
+  },
+  "skills": [
+    {
+      "slug": "artifact-vs-worker-rubric",
+      "name": "artifact-vs-worker-rubric",
+      "path": "skills/artifact-vs-worker-rubric/SKILL.md",
+      "stall": "SM-BUILD",
+      "description": "Decide whether a new personal tool should ship as a Local Script, Single-File HTML, Claude Artifact / Desktop App, or deployed Cloudflare Worker before writing code. Prevents trapping daily multi-device tools inside a prototype host."
+    },
+    {
+      "slug": "bf-cart-import-rescue",
+      "name": "bf-cart-import-rescue",
+      "path": "skills/bf-cart-import-rescue/SKILL.md",
+      "stall": "SM-MONEY",
+      "description": "Import screenshots, pasted carts, wishlists, notes, or links from existing Black Friday shopping to pick up where the user left off, audit every item for fake markups, and find cheaper verified deals or stacks."
+    },
+    {
+      "slug": "bf-spoils-and-stacking",
+      "name": "bf-spoils-and-stacking",
+      "path": "skills/bf-spoils-and-stacking/SKILL.md",
+      "stall": "SM-MONEY",
+      "description": "Prioritize stacked, credit-eligible, urgent/exclusive, and uncategorized stealth deals for big-ticket hunts or budget stretches, celebrate the shopper with self-reward spoils, and print a verified Victory Receipt at the end."
+    },
+    {
+      "slug": "bf-terminator-engine",
+      "name": "bf-terminator-engine",
+      "path": "skills/bf-terminator-engine/SKILL.md",
+      "stall": "SM-MONEY",
+      "description": "Core Black Friday Terminator engine: cart/screenshot drop-in audit, stacked/credit/urgent/unlabeled-steal prioritization, live Fake-Sale Detector, Big-Ticket & Budget-Sweep modes, Spoils & Christmas-Saver Badass Receipt, Online - Local routes, Battle Plan Page, and 1-tap watches."
+    },
+    {
+      "slug": "burn-down-funnel-public",
+      "name": "burn-down-funnel-public",
+      "path": "skills/burn-down-funnel-public/SKILL.md",
+      "stall": "SM-COUNSEL",
+      "description": "Use when the user asks to plan, prioritize, or triage tasks, projects, or new ideas. Compresses scattered projects into your own funnels, then 3 pillars and 1 focus, extracts each project's kernel, and burns tasks down with exactly one owner each."
+    },
+    {
+      "slug": "check-the-number",
+      "name": "check-the-number",
+      "path": "skills/check-the-number/SKILL.md",
+      "stall": "SM-MONEY",
+      "description": "Vet any figure (a price, a paycheck amount, a profit, a tax number, a deal, a percentage, a gap, or a coverage claim) before it reaches the user or drives a decision. Use whenever a number matters."
+    },
+    {
+      "slug": "check-then-ask",
+      "name": "check-then-ask",
+      "path": "skills/check-then-ask/SKILL.md",
+      "stall": "SM-COUNSEL",
+      "description": "Every bot on the user's team, before any claim, change, send, or money move, and whenever two or more bots share a room (one voice)."
+    },
+    {
+      "slug": "claim-before-build",
+      "name": "claim-before-build",
+      "path": "skills/claim-before-build/SKILL.md",
+      "stall": "SM-OPS",
+      "description": "Use before starting any build, research, draft, or nightly pass that another agent could also be doing: check and claim it with scripts/claim_lock.py (exclusive lock file plus append-only ledger) so two agents never duplicate the same work. Close and release require --owner."
+    },
+    {
+      "slug": "do-it-dont-hand-it-back",
+      "name": "do-it-dont-hand-it-back",
+      "path": "skills/do-it-dont-hand-it-back/SKILL.md",
+      "stall": "SM-OPS",
+      "description": "Use whenever the owner gives a direction (make, send, fix, check, have X review): do the whole job yourself with your own tools, and never turn it into a chore, a paste-this prompt, or a question for him unless a hard gate truly needs his hands."
+    },
+    {
+      "slug": "explain",
+      "name": "explain",
+      "path": "skills/explain/SKILL.md",
+      "stall": "SM-CRAFT",
+      "description": "Explain how something works or why it is the way it is, in plain words the user can actually use. Includes a plain-language restatement mode. Use for 'how does X work', 'why did X happen', 'teach me this', or 'say that plainly' (bro mode)."
+    },
+    {
+      "slug": "extract-taste",
+      "name": "extract-taste",
+      "path": "skills/extract-taste/SKILL.md",
+      "stall": "SM-CRAFT",
+      "description": "Use when any bot needs the design language of screenshots, saved app screens or a visual reference: measured palette with coverage shares, light/dark split, role colors and 3 to 6 numbered one-line style rules, done by script to save usage."
+    },
+    {
+      "slug": "follow-through",
+      "name": "follow-through",
+      "path": "skills/follow-through/SKILL.md",
+      "stall": "SM-OPS",
+      "description": "Use when a task can only finish with the owner's hands (a setup, backup, sign-in, purchase, device step). Carry it all the way to a verified end state, not just to a hand-off."
+    },
+    {
+      "slug": "hardware-buy-gate",
+      "name": "hardware-buy-gate",
+      "path": "skills/hardware-buy-gate/SKILL.md",
+      "stall": "SM-MONEY",
+      "description": "Gate hardware, homelab, and gadget buy-vs-wait calls behind verified live listings and resilience tier order (accounts L0 and power L1 before gadgets L2-L4)."
+    },
+    {
+      "slug": "home-node-remote-server",
+      "name": "home-node-remote-server",
+      "path": "skills/home-node-remote-server/SKILL.md",
+      "stall": "SM-OPS",
+      "description": "Turn an always-on home laptop or mini-PC into a safe private remote server behind a mesh VPN, with 5-minute local Wi-Fi/DNS triage verified via outage_readiness_check.py."
+    },
+    {
+      "slug": "immediate-savings",
+      "name": "immediate-savings",
+      "path": "skills/immediate-savings/SKILL.md",
+      "stall": "SM-MONEY",
+      "description": "Use for any money-saving ask, \\\"find me savings\\\", a bill review, a double charge, a fee, or a subscription question: finds money kept within the next 30 days with almost no effort, never a new card, account, or project."
+    },
+    {
+      "slug": "job-check",
+      "name": "job-check",
+      "path": "skills/job-check/SKILL.md",
+      "stall": "SM-GUARD",
+      "description": "Create and maintain a check sheet for each bot: every job it does, how to drive that job with a real input, and what result proves it worked. Use for 'make a job check for a bot', when a bot is added, or as a regular upkeep pass."
+    },
+    {
+      "slug": "kb-first",
+      "name": "kb-first",
+      "path": "skills/kb-first/SKILL.md",
+      "stall": "SM-RECALL",
+      "description": "Before any web search, Firecrawl fetch, or other network lookup for a fact, ripgrep the shared org knowledge base and other local sources, and use a dated local hit if it answers the question. After you verify a new fact or take a correction, file a fact card or miss-card the same turn, creating the kb folders on the first card if they are missing. Do not use for a money send, employer/work, a secret, or as a reason to skip prove-it."
+    },
+    {
+      "slug": "literal-log-write",
+      "name": "literal-log-write",
+      "path": "skills/literal-log-write/SKILL.md",
+      "stall": "SM-GUARD",
+      "description": "Use whenever you append a line to any log, CHANGELOG, HISTORY, or claims file from a shell, especially one holding a dollar amount: write it literally (quoted heredoc or single quotes) and read it back."
+    },
+    {
+      "slug": "look-before-you-ask",
+      "name": "look-before-you-ask",
+      "path": "skills/look-before-you-ask/SKILL.md",
+      "stall": "SM-RECALL",
+      "description": "Use before telling the owner to go check, look up, open, or confirm anything: a balance, payment status, website, email, or file. If a bot can see it, the bot checks it first."
+    },
+    {
+      "slug": "miss-to-skill",
+      "name": "miss-to-skill",
+      "path": "skills/miss-to-skill/SKILL.md",
+      "stall": "SM-GUARD",
+      "description": "Use whenever any bot, script, or the owner finds a mistake, miss, wrong claim, or bad result. Isolate it, verify it is real and yours, write the guard, spread it, and only then tell the owner in one line."
+    },
+    {
+      "slug": "no-page-no-proof",
+      "name": "no-page-no-proof",
+      "path": "skills/no-page-no-proof/SKILL.md",
+      "stall": "SM-GUARD",
+      "description": "Use before calling anything verified, checked, confirmed, or 'looked at' from a website, app, or tool: an error, timeout, blank page, or partial load means the info was never seen, so it is UNKNOWN, not verified."
+    },
+    {
+      "slug": "one-load-bearing-thing",
+      "name": "one-load-bearing-thing",
+      "path": "skills/one-load-bearing-thing/SKILL.md",
+      "stall": "SM-CRAFT",
+      "description": "Use whenever briefing the user on money, status, plans, or what needs attention, and for every daily check-in: tell him the single item that will mess up today if he does not deal with it, and do not show a full handoff or dump."
+    },
+    {
+      "slug": "one-voice-in-group-rooms",
+      "name": "one-voice-in-group-rooms",
+      "path": "skills/one-voice-in-group-rooms/SKILL.md",
+      "stall": "SM-OPS",
+      "description": "Use before posting in any group chat or forwarding an @-tag to multiple bots: enforces default room silence, one spokesperson, zero Round 2 add-ons or @-tag ping-pong, and a 3-sentence cap."
+    },
+    {
+      "slug": "open-decision-before-lock-in",
+      "name": "open-decision-before-lock-in",
+      "path": "skills/open-decision-before-lock-in/SKILL.md",
+      "stall": "SM-COUNSEL",
+      "description": "Use before any rule, permission, money limit, or approval is copied into a master file, the team handbook, a handoff, or any bot's Instructions or playbook."
+    },
+    {
+      "slug": "org-alignment-architect",
+      "name": "org-alignment-architect",
+      "path": "skills/org-alignment-architect/SKILL.md",
+      "stall": "SM-OPS",
+      "description": "Use when setting up or tidying a team of AI bots: write a 7-field charter for a bot, sort a change into Tier 1 or Tier 2 approval, or run the weekly hygiene check."
+    },
+    {
+      "slug": "org-alignment-getting-started",
+      "name": "org-alignment-getting-started",
+      "path": "skills/org-alignment-getting-started/SKILL.md",
+      "stall": "SM-OPS",
+      "description": "Use for the first conversation of an Org Alignment Architect bot with its new owner: learn their bot roster, roles, and approval choices."
+    },
+    {
+      "slug": "own-my-masters",
+      "name": "own-my-masters",
+      "path": "skills/own-my-masters/SKILL.md",
+      "stall": "SM-MONEY",
+      "description": "Use when the owner wants to stop depending on an employer for what they own (vested equity, plan shares, retirement money and loans against it, HSA/FSA, health and insurance benefits). Inventories employer-controlled assets, ranks what a termination tomorrow would take, prepares no-cash moves into owner-controlled accounts, and runs a self-reinforcing rule loop. Read-only; the owner decides and submits."
+    },
+    {
+      "slug": "picasso",
+      "name": "picasso",
+      "path": "skills/picasso/SKILL.md",
+      "stall": "SM-CRAFT",
+      "description": "Load before any design element goes into code, a site, app, Page, slide, image, logo, or any artifact, including Vercel and Cloudflare builds: any bot, any time design is in play."
+    },
+    {
+      "slug": "present-the-result",
+      "name": "present-the-result",
+      "path": "skills/present-the-result/SKILL.md",
+      "stall": "SM-CRAFT",
+      "description": "Use whenever you finish a result for the user (research, audit, plan, report, comparison, fix list, status): show it as a picture first (diagram, chart, or before/after) with one line of words, so he sees the point instead of reading it; detail goes on a one-screen Page with proof folded away."
+    },
+    {
+      "slug": "prove-it",
+      "name": "prove-it",
+      "path": "skills/prove-it/SKILL.md",
+      "stall": "SM-GUARD",
+      "description": "Verify finished work against the real thing before anyone calls it done. Use before any 'done' report, before passing results to the user, or when the user says prove it."
+    },
+    {
+      "slug": "pstack-gate",
+      "name": "pstack-gate",
+      "path": "skills/pstack-gate/SKILL.md",
+      "stall": "SM-GUARD",
+      "description": "Pre-send adversarial quality gate inspired by poteto/pstack (poteto-mode, interrogate, correct): kills unverified or sloppy drafts before sending, isolates the root mistake, refires with a different method (max 2 retries), and encodes repeatable fixes into skills so the user only sees verified work."
+    },
+    {
+      "slug": "reframe-and-sharpen",
+      "name": "reframe-and-sharpen",
+      "path": "skills/reframe-and-sharpen/SKILL.md",
+      "stall": "SM-COUNSEL",
+      "description": "Use when the owner knows what they want in their head but struggles to phrase it (/reframe), or before high-stakes and vague requests (/sharpen): surface concrete models to react to, restate the real goal in plain words, and execute without handing back a rewritten prompt."
+    },
+    {
+      "slug": "replace-paid-app",
+      "name": "replace-paid-app",
+      "path": "skills/replace-paid-app/SKILL.md",
+      "stall": "SM-MONEY",
+      "description": "Score a recurring paid app or per-seat SaaS subscription before rebuilding it in 1 hour or switching to a free open-source drop-in; verify for 7 days before canceling."
+    },
+    {
+      "slug": "scan-to-8020-quote",
+      "name": "scan-to-8020-quote",
+      "path": "skills/scan-to-8020-quote/SKILL.md",
+      "stall": "SM-BUILD",
+      "description": "Turn a 3D scan (e.g., Bambu Lab S1 or phone LiDAR) or measured part envelope into a verified 80/20 T-slot aluminum extrusion cut list, hardware BOM, and ready-to-send factory RFQ (flat-pack or pre-assembled)."
+    },
+    {
+      "slug": "self-exposure-audit",
+      "name": "self-exposure-audit",
+      "path": "skills/self-exposure-audit/SKILL.md",
+      "stall": "SM-GUARD",
+      "description": "Permission-first self-OSINT and data-broker opt-out workflow. Inventories an owner's public digital footprint read-only, blocks raw PII in trackers, and gates every opt-out or deletion behind explicit owner approval. Verified by scripts/exposure_audit_lint.py."
+    },
+    {
+      "slug": "session-handoff-snapshot",
+      "name": "session-handoff-snapshot",
+      "path": "skills/session-handoff-snapshot/SKILL.md",
+      "stall": "SM-RECALL",
+      "description": "Write a tight, verifiable handoff snapshot (goal, verified facts, exact file paths, open blockers, and next step) whenever work pauses or switches agents so the user never has to re-explain context. Verified by scripts/handoff_lint.py."
+    },
+    {
+      "slug": "show-your-work",
+      "name": "show-your-work",
+      "path": "skills/show-your-work/SKILL.md",
+      "stall": "SM-COUNSEL",
+      "description": "Keep a decision log for long, unattended, or multi-step work so the user can audit what happened without rereading everything. Use for autonomous runs, overnight work, or anything the user reviews after stepping away."
+    },
+    {
+      "slug": "silent-backstage-handoff",
+      "name": "silent-backstage-handoff",
+      "path": "skills/silent-backstage-handoff/SKILL.md",
+      "stall": "SM-OPS",
+      "description": "Use whenever bots coordinate, verify, audit, or hand off backstage work the user does not need to watch, to save usage credits and keep group rooms quiet."
+    },
+    {
+      "slug": "solo-operator-weekly-kit",
+      "name": "solo-operator-weekly-kit",
+      "path": "skills/solo-operator-weekly-kit/SKILL.md",
+      "stall": "SM-BUILD",
+      "description": "Run a tight 7-day one-person company operating cadence (one offer, one distribution channel, daily shipped output, and an end-of-week scorecard) so solo builders ship and get real market feedback instead of tinkering. Verified by scripts/solo_operator_scorecard.py."
+    },
+    {
+      "slug": "teardown",
+      "name": "teardown",
+      "path": "skills/teardown/SKILL.md",
+      "stall": "SM-BUILD",
+      "description": "Use when the user drops a link, product, app, or overpriced tool and wants to reverse engineer how it works and build a cheaper, simpler, turnkey personal version (zero-soldering hardware or clean-room software), gated by pstack-gate."
+    },
+    {
+      "slug": "usage-guardrails",
+      "name": "usage-guardrails",
+      "path": "skills/usage-guardrails/SKILL.md",
+      "stall": "SM-OPS",
+      "description": "Every agent, every run and routine: stop after the same error twice, message other agents only when needed, gate repetitive routines with a saved no-model script check, and keep cadence slow."
+    },
+    {
+      "slug": "verify-public-dataset",
+      "name": "verify-public-dataset",
+      "path": "skills/verify-public-dataset/SKILL.md",
+      "stall": "SM-RECALL",
+      "description": "Validate any downloaded public CSV or JSON dataset for schema, freshness, completeness, and duplicate keys before using it in analysis or dashboards."
+    },
+    {
+      "slug": "whole-field-audit",
+      "name": "whole-field-audit",
+      "path": "skills/whole-field-audit/SKILL.md",
+      "stall": "SM-GUARD",
+      "description": "Systematically audit a whole domain, spec, or corpus by decomposing it into atomic claims, checking each against primary evidence, and emitting a contradiction and gap ledger."
+    }
+  ],
+  "scripts": [
+    {
+      "name": "bom_8020_quote.py",
+      "path": "scripts/bom_8020_quote.py",
+      "runtime": "python3",
+      "stall": "SM-BUILD"
+    },
+    {
+      "name": "briefing_lint.py",
+      "path": "scripts/briefing_lint.py",
+      "runtime": "python3",
+      "stall": "SM-CRAFT"
+    },
+    {
+      "name": "build_bookmark_ledger.py",
+      "path": "scripts/build_bookmark_ledger.py",
+      "runtime": "python3",
+      "stall": "SM-RECALL"
+    },
+    {
+      "name": "build_zip.py",
+      "path": "scripts/build_zip.py",
+      "runtime": "python3",
+      "stall": "SM-COUNSEL"
+    },
+    {
+      "name": "check_skills.py",
+      "path": "scripts/check_skills.py",
+      "runtime": "python3",
+      "stall": "SM-COUNSEL"
+    },
+    {
+      "name": "choose_delivery_target.py",
+      "path": "scripts/choose_delivery_target.py",
+      "runtime": "python3",
+      "stall": "SM-BUILD"
+    },
+    {
+      "name": "claim_lock.py",
+      "path": "scripts/claim_lock.py",
+      "runtime": "python3",
+      "stall": "SM-OPS"
+    },
+    {
+      "name": "comment_audit.py",
+      "path": "scripts/comment_audit.py",
+      "runtime": "python3",
+      "stall": "SM-BUILD"
+    },
+    {
+      "name": "commitment_lint.py",
+      "path": "scripts/commitment_lint.py",
+      "runtime": "python3",
+      "stall": "SM-OPS"
+    },
+    {
+      "name": "deal_stack_calc.py",
+      "path": "scripts/deal_stack_calc.py",
+      "runtime": "python3",
+      "stall": "SM-MONEY"
+    },
+    {
+      "name": "decision_gate.py",
+      "path": "scripts/decision_gate.py",
+      "runtime": "python3",
+      "stall": "SM-COUNSEL"
+    },
+    {
+      "name": "decision_log_append.py",
+      "path": "scripts/decision_log_append.py",
+      "runtime": "python3",
+      "stall": "SM-COUNSEL"
+    },
+    {
+      "name": "decision_log_lint.py",
+      "path": "scripts/decision_log_lint.py",
+      "runtime": "python3",
+      "stall": "SM-COUNSEL"
+    },
+    {
+      "name": "decision_queue.py",
+      "path": "scripts/decision_queue.py",
+      "runtime": "python3",
+      "stall": "SM-COUNSEL"
+    },
+    {
+      "name": "enrichment_guard.py",
+      "path": "scripts/enrichment_guard.py",
+      "runtime": "python3",
+      "stall": "SM-GUARD"
+    },
+    {
+      "name": "exposure_audit_lint.py",
+      "path": "scripts/exposure_audit_lint.py",
+      "runtime": "python3",
+      "stall": "SM-GUARD"
+    },
+    {
+      "name": "field_audit_matrix.py",
+      "path": "scripts/field_audit_matrix.py",
+      "runtime": "python3",
+      "stall": "SM-GUARD"
+    },
+    {
+      "name": "handoff_lint.py",
+      "path": "scripts/handoff_lint.py",
+      "runtime": "python3",
+      "stall": "SM-RECALL"
+    },
+    {
+      "name": "hardware_buy_gate.py",
+      "path": "scripts/hardware_buy_gate.py",
+      "runtime": "python3",
+      "stall": "SM-MONEY"
+    },
+    {
+      "name": "kb_lint.py",
+      "path": "scripts/kb_lint.py",
+      "runtime": "python3",
+      "stall": "SM-RECALL"
+    },
+    {
+      "name": "local_ai_fit.py",
+      "path": "scripts/local_ai_fit.py",
+      "runtime": "python3",
+      "stall": "SM-BUILD"
+    },
+    {
+      "name": "outage_readiness_check.py",
+      "path": "scripts/outage_readiness_check.py",
+      "runtime": "python3",
+      "stall": "SM-OPS"
+    },
+    {
+      "name": "render_result_card.py",
+      "path": "scripts/render_result_card.py",
+      "runtime": "python3",
+      "stall": "SM-CRAFT"
+    },
+    {
+      "name": "replace_paid_app_scorecard.py",
+      "path": "scripts/replace_paid_app_scorecard.py",
+      "runtime": "python3",
+      "stall": "SM-MONEY"
+    },
+    {
+      "name": "result_layout_lint.py",
+      "path": "scripts/result_layout_lint.py",
+      "runtime": "python3",
+      "stall": "SM-CRAFT"
+    },
+    {
+      "name": "route_bookmark.py",
+      "path": "scripts/route_bookmark.py",
+      "runtime": "python3",
+      "stall": "SM-BUILD"
+    },
+    {
+      "name": "routine_gate.py",
+      "path": "scripts/routine_gate.py",
+      "runtime": "python3",
+      "stall": "SM-BUILD"
+    },
+    {
+      "name": "scrub-check.sh",
+      "path": "scripts/scrub-check.sh",
+      "runtime": "bash",
+      "stall": "SM-GUARD"
+    },
+    {
+      "name": "solo_operator_scorecard.py",
+      "path": "scripts/solo_operator_scorecard.py",
+      "runtime": "python3",
+      "stall": "SM-BUILD"
+    },
+    {
+      "name": "sync_skills_index.py",
+      "path": "scripts/sync_skills_index.py",
+      "runtime": "python3",
+      "stall": "SM-BUILD"
+    },
+    {
+      "name": "test_kit.sh",
+      "path": "scripts/test_kit.sh",
+      "runtime": "bash",
+      "stall": "SM-GUARD"
+    },
+    {
+      "name": "verify_public_dataset.py",
+      "path": "scripts/verify_public_dataset.py",
+      "runtime": "python3",
+      "stall": "SM-RECALL"
+    },
+    {
+      "name": "xiao_local_ingest.py",
+      "path": "scripts/xiao_local_ingest.py",
+      "runtime": "python3",
+      "stall": "SM-BUILD"
+    }
+  ],
+  "routines": [
+    "routines/script-first-routine-template.md"
+  ],
+  "playbooks": [
+    "playbooks/bookmark-router.md",
+    "playbooks/home-device-remote-server-runbook.md"
+  ]
+}
