@@ -1,6 +1,6 @@
 # keymaker-skills
 
-![status: experimental](https://img.shields.io/badge/status-experimental-orange)
+![status: experimental](https://img.shields.io/badge/status-experimental-orange) [![tests](https://github.com/RandoBrandopocalypse/keymaker-skills/actions/workflows/tests.yml/badge.svg)](https://github.com/RandoBrandopocalypse/keymaker-skills/actions/workflows/tests.yml) ![license: MIT](https://img.shields.io/badge/license-MIT-blue)
 
 Portable agent skills from the keymaker stack, a public skill kit in the spirit of pstack. This repo holds 42 scrubbed, reusable skills from the kit plus the burn-down funnel planning skill. Each skill is plain Markdown instructions with YAML frontmatter. Most are instructions only; the kit's helper scripts and playbooks are included under `scripts/`, `routines/` and `playbooks/`. They work in Claude.ai, Claude Code, and other agents that load SKILL.md folders.
 
@@ -152,3 +152,5 @@ See [RELEASING.md](RELEASING.md). Releases are built locally or by CI; publishin
 - It is not financial, tax or legal advice.
 
 MIT licensed, see [LICENSE](LICENSE).
+
+Contributing: [CONTRIBUTING.md](CONTRIBUTING.md). Security reports: [SECURITY.md](SECURITY.md).
