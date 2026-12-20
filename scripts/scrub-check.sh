@@ -43,7 +43,11 @@ HITS="$TMPDIR_SCAN/hits.txt"
 : > "$HITS"
 
 # List text-ish files; skip git and common binaries.
-mapfile -d '' FILES < <(
+# Use a read loop instead of mapfile so macOS Bash 3.2 can run this scan.
+FILES=()
+while IFS= read -r -d '' file; do
+  FILES+=("$file")
+done < <(
   find "$TARGET" \
     -type f \
     ! -path '*/.git/*' \
@@ -58,7 +62,7 @@ scan_regex() {
   local label=${1}
   local pattern=${2}
   local f
-  for f in "${FILES[@]}"; do
+  for f in "${FILES[@]+"${FILES[@]}"}"; do
     [[ -n "$f" ]] || continue
     # -I skips binary; keep going if a file cannot be read
     grep -n -E -I -e "$pattern" "$f" 2>/dev/null | while IFS= read -r line; do
@@ -72,7 +76,7 @@ scan_fixed() {
   local needle=${2}
   local grep_opts=${3}
   local f
-  for f in "${FILES[@]}"; do
+  for f in "${FILES[@]+"${FILES[@]}"}"; do
     [[ -n "$f" ]] || continue
     grep -n -I $grep_opts -F -e "$needle" "$f" 2>/dev/null | while IFS= read -r line; do
       printf '%s\t%s\t%s\n' "$label" "$f" "$line" >> "$HITS"
@@ -87,7 +91,7 @@ scan_word() {
   local escaped
   escaped=$(printf '%s' "$term" | sed -e 's/[.[\*^$(){}?+|/]/\\&/g')
   local f
-  for f in "${FILES[@]}"; do
+  for f in "${FILES[@]+"${FILES[@]}"}"; do
     [[ -n "$f" ]] || continue
     grep -n -E -I $flags -e "\\b${escaped}\\b" "$f" 2>/dev/null | while IFS= read -r line; do
       printf '%s\t%s\t%s\n' "$label" "$f" "$line" >> "$HITS"

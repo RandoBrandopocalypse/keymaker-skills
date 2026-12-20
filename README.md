@@ -139,7 +139,7 @@ The full stall-by-stall map, including scripts and playbooks, is in [CATALOG.md]
 
 ## Checks
 
-`python3 scripts/check_skills.py` lints each skill's frontmatter (`name` matches the folder, `description` present), fails on any reference to a file that doesn't exist, and fails when a skill uses a term it never defines or promises a numbered list it never names. `python3 -m unittest discover -s tests` runs it plus the content checks. `bash scripts/test_kit.sh` runs the kit's own gates, including the leak scan. CI runs the tests on Linux, macOS and Windows.
+`python3 scripts/check_skills.py` lints each skill's frontmatter (`name` matches the folder, `description` present), fails on any reference to a file that doesn't exist, and fails when a skill uses a term it never defines or promises a numbered list it never names. `python3 -m unittest discover -s tests` runs it plus the content checks. `bash scripts/test_kit.sh` runs the kit's own gates, including the leak scan. CI runs the tests and `scripts/test_kit.sh` on Linux, macOS and Windows.
 
 ## Releasing
 
