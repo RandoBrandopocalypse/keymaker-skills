@@ -21,6 +21,17 @@ jobs:
       - name: Tests (stdlib only, no network)
         shell: bash
         run: python -m unittest discover -s tests -v
+      - name: Kit gates (index sync, leak scan, script self-tests)
+        shell: bash
+        run: |
+          if ! command -v python3 >/dev/null 2>&1; then
+            mkdir -p "$RUNNER_TEMP/pybin"
+            printf '#!/usr/bin/env bash\nexec python "$@"\n' > "$RUNNER_TEMP/pybin/python3"
+            chmod +x "$RUNNER_TEMP/pybin/python3"
+            echo "$RUNNER_TEMP/pybin" >> "$GITHUB_PATH"
+            export PATH="$RUNNER_TEMP/pybin:$PATH"
+          fi
+          bash scripts/test_kit.sh
       - name: Build skill ZIPs
         shell: bash
         run: python scripts/build_zip.py
