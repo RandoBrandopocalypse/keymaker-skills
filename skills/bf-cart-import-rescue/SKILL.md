@@ -2,7 +2,7 @@
 name: bf-cart-import-rescue
 description: "Import screenshots, pasted carts, wishlists, notes, or links from existing Black Friday shopping to pick up where the user left off, audit every item for fake markups, and find cheaper verified deals or stacks."
 ---
-# Black Friday Terminator — Cart & List Import Rescue
+# Black Friday cart and list import rescue
 
 Use this skill whenever the user already started Black Friday shopping and wants to hand over screenshots of their shopping carts, wishlists, Notes lists, order confirmations, or pasted links so you can pick up right where they left off and beat their current prices. Zero external plugins, zero logins, and zero setup required.
 

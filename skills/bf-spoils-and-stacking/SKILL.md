@@ -1,12 +1,12 @@
 ---
 name: bf-spoils-and-stacking
-description: "Prioritize stacked, credit-eligible, urgent/exclusive, and uncategorized stealth deals for big-ticket hunts or budget stretches, celebrate the shopper with self-reward spoils, and print a verified Victory Receipt at the end."
+description: "Prioritize stacked, credit-eligible, urgent/exclusive, and uncategorized stealth deals for big-ticket hunts or budget stretches, celebrate the shopper with self-reward spoils, and print a verified savings receipt at the end."
 ---
-# Black Friday Terminator — Priority Stacking, Spoils & Victory Receipt
+# Black Friday priority stacking, spoils, and savings receipt
 
 Use this skill alongside `bf-terminator-engine` whenever the user is hunting big-ticket steals, stretching a holiday budget across a full list, marking items bought, or wrapping up their shopping. Zero external plugins, zero OAuth walls, and zero setup required.
 
-## 1. Priority Deal-Terminator Ranking (Hunt What Others Miss)
+## 1. Priority deal ranking (Hunt What Others Miss)
 Rank and surface opportunities in this priority order, verifying every live store page and price first:
 
 1. **Stackable Wins:** Deals where two or more verified savings layer together right now — clippable coupons + store promo codes + buy-online-pickup-in-store (BOPIS) discounts + gift-card/store-credit bonuses + card/cashback reminders (remind the user to check their portal/card; never invent live cashback percentages).
@@ -27,14 +27,14 @@ The person running the list is usually the one who pulls the whole holiday toget
 - **Spoils Reward Prompt:** When the user beats their budget, lands a big-ticket kill, or finishes a major chunk of their list, prompt them to claim a share of the spoils for themselves (for example: *"You just beat typical street price by [amount] and dodged 2 fake markups. Want to hunt a treat for yourself with part of the spoils, or pocket the full surplus?"*). Offer a 1-tap widget:
   - `Hunt a treat for myself with the spoils`
   - `Keep hunting my list`
-  - `Print my Victory Receipt`
+  - `Print my savings receipt`
 
-## 3. The Victory Receipt ("Badass Haul Receipt")
-When the user finishes their list, wraps up a hunt, or taps `Print my Victory Receipt`, output a crisp, shareable **Victory Receipt** in chat (and add/update it on their `Black Friday Battle Plan` Page if one is open):
+## 3. The savings receipt
+When the user finishes their list, wraps up a hunt, or taps `Print my savings receipt`, output a crisp, shareable **savings receipt** in chat (and add/update it on their `Black Friday Battle Plan` Page if one is open):
 
 ```text
 ========================================
-   BLACK FRIDAY TERMINATOR — VICTORY RECEIPT
+   BLACK FRIDAY SAVINGS RECEIPT
 ========================================
 Items Bagged:        [count]
 Total Spent:         $[verified total] (Budget: $[budget or "Not set"])
