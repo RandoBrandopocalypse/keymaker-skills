@@ -3,7 +3,7 @@
   "schema_version": "1.0",
   "license": "MIT",
   "counts": {
-    "skills": 43,
+    "skills": 49,
     "scripts": 33,
     "routines": 1,
     "playbooks": 2
@@ -48,6 +48,13 @@
       "path": "skills/burn-down-funnel-public/SKILL.md",
       "stall": "SM-COUNSEL",
       "description": "Use when the user asks to plan, prioritize, or triage tasks, projects, or new ideas. Compresses scattered projects into your own funnels, then 3 pillars and 1 focus, extracts each project's kernel, and burns tasks down with exactly one owner each."
+    },
+    {
+      "slug": "check-reply-length",
+      "name": "check-reply-length",
+      "path": "skills/check-reply-length/SKILL.md",
+      "stall": "SM-CRAFT",
+      "description": "Use right before sending any message to the owner, to reinforce One Bit at a Time by catching replies that are too long."
     },
     {
       "slug": "check-the-number",
@@ -127,6 +134,13 @@
       "description": "Create and maintain a check sheet for each bot: every job it does, how to drive that job with a real input, and what result proves it worked. Use for 'make a job check for a bot', when a bot is added, or as a regular upkeep pass."
     },
     {
+      "slug": "k7-one-tap-asks-through-one-funnel",
+      "name": "k7-one-tap-asks-through-one-funnel",
+      "path": "skills/k7-one-tap-asks-through-one-funnel/SKILL.md",
+      "stall": "SM-CRAFT",
+      "description": "Use whenever the owner must answer, choose, approve, confirm or act, and whenever several bots or rooms are asking him things or a thread might drop: one owning bot, one deduped one-tap question with a default; re-asked every 2 hours until he answers only for money, sends, deletes, posts and logins."
+    },
+    {
       "slug": "kb-first",
       "name": "kb-first",
       "path": "skills/kb-first/SKILL.md",
@@ -155,11 +169,32 @@
       "description": "Use whenever any bot, script, or the owner finds a mistake, miss, wrong claim, or bad result. Isolate it, verify it is real and yours, write the guard, spread it, and only then tell the owner in one line."
     },
     {
+      "slug": "no-buried-asks-use-a-clickable-card",
+      "name": "no-buried-asks-use-a-clickable-card",
+      "path": "skills/no-buried-asks-use-a-clickable-card/SKILL.md",
+      "stall": "SM-CRAFT",
+      "description": "Use before sending any message to the owner that asks him to do, provide, upload, decide, approve, confirm, or acknowledge anything. Every such request must be an easy-to-click card, never a sentence buried in prose."
+    },
+    {
       "slug": "no-page-no-proof",
       "name": "no-page-no-proof",
       "path": "skills/no-page-no-proof/SKILL.md",
       "stall": "SM-GUARD",
       "description": "Use before calling anything verified, checked, confirmed, or 'looked at' from a website, app, or tool: an error, timeout, blank page, or partial load means the info was never seen, so it is UNKNOWN, not verified."
+    },
+    {
+      "slug": "on-screen-walkthrough-bubbles",
+      "name": "on-screen-walkthrough-bubbles",
+      "path": "skills/on-screen-walkthrough-bubbles/SKILL.md",
+      "stall": "SM-CRAFT",
+      "description": "Use when the user wants a walkthrough where a bubble pops up on their screen and shows exactly where to tap or click (for example pinning repos, changing a setting, or finding a button on a website), or asks why a bot cannot draw a bubble on their screen. Build a browser userscript that highlights the target page elements step by step, test it on a local mock page, and wait for the user's own yes from the device where the walkthrough will run before installing anything."
+    },
+    {
+      "slug": "one-bit-at-a-time",
+      "name": "one-bit-at-a-time",
+      "path": "skills/one-bit-at-a-time/SKILL.md",
+      "stall": "SM-CRAFT",
+      "description": "Use on every reply to the owner: send only one small piece of information, one step, or one decision, then stop and wait for him before the next piece."
     },
     {
       "slug": "one-load-bearing-thing",
@@ -307,6 +342,13 @@
       "path": "skills/verify-public-dataset/SKILL.md",
       "stall": "SM-RECALL",
       "description": "Validate any downloaded public CSV or JSON dataset for schema, freshness, completeness, and duplicate keys before using it in analysis or dashboards."
+    },
+    {
+      "slug": "walk-through-decisions",
+      "name": "walk-through-decisions",
+      "path": "skills/walk-through-decisions/SKILL.md",
+      "stall": "SM-CRAFT",
+      "description": "Use when the owner has several decisions, findings, or next steps pending, to reinforce One Bit at a Time by presenting them one decision at a time."
     },
     {
       "slug": "whole-field-audit",

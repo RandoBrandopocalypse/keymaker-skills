@@ -2,7 +2,7 @@
 
 ![status: experimental](https://img.shields.io/badge/status-experimental-orange) [![tests](https://github.com/RandoBrandopocalypse/keymaker-skills/actions/workflows/tests.yml/badge.svg)](https://github.com/RandoBrandopocalypse/keymaker-skills/actions/workflows/tests.yml) ![license: MIT](https://img.shields.io/badge/license-MIT-blue)
 
-Portable agent skills from the keymaker stack, a public skill kit in the spirit of pstack. This repo holds 42 scrubbed, reusable skills from the kit plus the burn-down funnel planning skill. Each skill is plain Markdown instructions with YAML frontmatter. Most are instructions only; the kit's helper scripts and playbooks are included under `scripts/`, `routines/` and `playbooks/`. They work in Claude.ai, Claude Code, and other agents that load SKILL.md folders.
+Portable agent skills from the keymaker stack, a public skill kit in the spirit of pstack. This repo holds 48 scrubbed, reusable skills from the kit plus the burn-down funnel planning skill. Each skill is plain Markdown instructions with YAML frontmatter. Most are instructions only; the kit's helper scripts and playbooks are included under `scripts/`, `routines/` and `playbooks/`. They work in Claude.ai, Claude Code, and other agents that load SKILL.md folders.
 
 This repo was renamed from its earlier skills-repo name. Old links redirect here.
 
@@ -74,6 +74,12 @@ The full stall-by-stall map, including scripts and playbooks, is in [CATALOG.md]
 | :--- | :--- |
 | [`explain`](skills/explain/SKILL.md) | Explain how something works or why a choice was made in plain language. |
 | [`extract-taste`](skills/extract-taste/SKILL.md) | Measure a design language from screenshots by script: palette with coverage shares, light/dark split, role colors, and 3 to 6 numbered one-line style rules, corrected by eye. |
+| [`check-reply-length`](skills/check-reply-length/SKILL.md) | Before sending a message to the owner, catch replies with more than 3 sentences, more than one topic, or lists and headings. |
+| [`k7-one-tap-asks-through-one-funnel`](skills/k7-one-tap-asks-through-one-funnel/SKILL.md) | Ask the owner with one-tap choices and a recommended default through one owning bot, and mark a decision waiting for his tap with 🔴 READY FOR YOUR TAP. |
+| [`no-buried-asks-use-a-clickable-card`](skills/no-buried-asks-use-a-clickable-card/SKILL.md) | Put every request for the owner to act, decide, approve, or provide something in an easy-to-click card, never buried in prose. |
+| [`on-screen-walkthrough-bubbles`](skills/on-screen-walkthrough-bubbles/SKILL.md) | Show where to click with step bubbles attached to page elements via a self-contained browser userscript; prepare locally and wait for the user's yes from the target device before installing. |
+| [`one-bit-at-a-time`](skills/one-bit-at-a-time/SKILL.md) | Send the owner one small piece of information, one step, or one decision in at most 3 short sentences, then wait. |
+| [`walk-through-decisions`](skills/walk-through-decisions/SKILL.md) | When several decisions, findings, or next steps are pending, present them one decision at a time. |
 | [`one-load-bearing-thing`](skills/one-load-bearing-thing/SKILL.md) | Surface the single item that will break today instead of dumping a wall of text. |
 | [`picasso`](skills/picasso/SKILL.md) | Borrow iconic design motifs legally and transform them cleanly before shipping visuals. |
 | [`present-the-result`](skills/present-the-result/SKILL.md) | Lead with a scannable visual or tight verdict; fold supporting proof away. |

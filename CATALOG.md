@@ -1,6 +1,6 @@
 # keymaker-skills Catalog (by stall)
 
-Complete map of the **43 skills**, **33 runnable scripts**, **1 routine template**, and **2 playbooks** in `keymaker-skills`. Every entry passes `scripts/test_kit.sh` (`LEAKS: 0`).
+Complete map of the **49 skills**, **33 runnable scripts**, **1 routine template**, and **2 playbooks** in `keymaker-skills`. Every entry passes `scripts/test_kit.sh` (`LEAKS: 0`).
 
 ## 1. Recall (`SM-RECALL`) — Local-first lookup, snapshots & dataset verification
 - `skills/kb-first/SKILL.md` — Ripgrep local knowledge bases before opening a web search; file dated fact/miss cards on new findings.
@@ -78,6 +78,12 @@ Complete map of the **43 skills**, **33 runnable scripts**, **1 routine template
 - `skills/one-load-bearing-thing/SKILL.md` — Surface the single item that will break today instead of dumping a wall of text.
 - `skills/explain/SKILL.md` — Explain how something works or why a choice was made in plain language.
 - `skills/extract-taste/SKILL.md` — Measure a design language from screenshots by script: palette with coverage shares, light/dark split, role colors, and 3 to 6 numbered one-line style rules, corrected by eye.
+- `skills/on-screen-walkthrough-bubbles/SKILL.md` — Show where to click with step bubbles attached to page elements via a self-contained browser userscript; prepare locally and wait for the user's yes from the target device before installing.
+- `skills/one-bit-at-a-time/SKILL.md` — Send the owner one small piece of information, one step, or one decision in at most 3 short sentences, then wait.
+- `skills/check-reply-length/SKILL.md` — Before sending a message to the owner, catch replies with more than 3 sentences, more than one topic, or lists and headings.
+- `skills/walk-through-decisions/SKILL.md` — When several decisions, findings, or next steps are pending, present them one decision at a time.
+- `skills/no-buried-asks-use-a-clickable-card/SKILL.md` — Put every request for the owner to act, decide, approve, or provide something in an easy-to-click card, never buried in prose.
+- `skills/k7-one-tap-asks-through-one-funnel/SKILL.md` — Ask the owner with one-tap choices and a recommended default through one owning bot, and mark a decision waiting for his tap with 🔴 READY FOR YOUR TAP.
 - `scripts/briefing_lint.py` — Zero-dep Craft briefing linter enforcing word budgets (`--max-words`) and flagging filler/meta openers (`--self-test` PASS).
 - `scripts/result_layout_lint.py` — Zero-dep Craft presentation linter checking picture-first chat outputs (`--mode chat`: visual first, <=8 mermaid nodes, <=2 prose lines) and one-screen Page/Canvas invariants (`--mode page`: no TOC, <=4 table cols, <=3 Needs-you/Done rows; `--self-test` PASS 4/4).
 - `scripts/render_result_card.py` — Zero-dep Craft picture-first chat card & one-screen Page/Canvas generator from JSON (auto-folds >8 mermaid nodes, >3 Needs-you/Done rows, and >4 table cols into `<details>`; cross-verified with `scripts/result_layout_lint.py`, `--self-test` PASS 4/4).
