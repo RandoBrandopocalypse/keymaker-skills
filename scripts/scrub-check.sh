@@ -43,7 +43,11 @@ HITS="$TMPDIR_SCAN/hits.txt"
 : > "$HITS"
 
 # List text-ish files; skip git and common binaries.
-mapfile -d '' FILES < <(
+# Use a read loop instead of mapfile so macOS Bash 3.2 can run this scan.
+FILES=()
+while IFS= read -r -d '' file; do
+  FILES+=("$file")
+done < <(
   find "$TARGET" \
     -type f \
     ! -path '*/.git/*' \
