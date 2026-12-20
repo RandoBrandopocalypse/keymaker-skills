@@ -11,8 +11,19 @@ import sys
 import tempfile
 import urllib.error
 import urllib.request
-from datetime import datetime
-from zoneinfo import ZoneInfo
+from datetime import datetime, timezone
+from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
+
+
+def resolve_tz(name: str):
+    # Windows CPython has no IANA tz database unless tzdata is installed.
+    # UTC is available from the standard library on every supported OS.
+    if name.upper() in {"UTC", "GMT", "ETC/UTC", "ETC/GMT"}:
+        return timezone.utc
+    try:
+        return ZoneInfo(name)
+    except ZoneInfoNotFoundError as exc:
+        raise SystemExit(f"unknown timezone {name!r}: {exc}") from exc
 
 
 def fetch_frame(url: str, timeout: int = 5) -> bytes:
@@ -50,7 +61,7 @@ def main() -> int:
     p.add_argument("--self-test", action="store_true", help="Run offline dry-run with a test byte payload")
     args = p.parse_args()
 
-    stamp = datetime.now(ZoneInfo(args.tz)).strftime("%Y%m%d-%H%M%S")
+    stamp = datetime.now(resolve_tz(args.tz)).strftime("%Y%m%d-%H%M%S")
 
     if args.self_test:
         if args.out_dir == "./captures":
