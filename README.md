@@ -103,39 +103,39 @@ The full stall-by-stall map, including scripts and playbooks, is in [CATALOG.md]
 
 | Script | What it does |
 | :--- | :--- |
-| `scripts/bom_8020_quote.py` | Kit helper script. |
-| `scripts/briefing_lint.py` | Kit helper script. |
-| `scripts/build_bookmark_ledger.py` | Kit helper script. |
-| `scripts/build_zip.py` | Kit helper script. |
-| `scripts/check_skills.py` | Kit helper script. |
-| `scripts/choose_delivery_target.py` | Kit helper script. |
-| `scripts/claim_lock.py` | Kit helper script. |
-| `scripts/comment_audit.py` | Kit helper script. |
-| `scripts/commitment_lint.py` | Kit helper script. |
-| `scripts/deal_stack_calc.py` | Kit helper script. |
-| `scripts/decision_gate.py` | Kit helper script. |
-| `scripts/decision_log_append.py` | Kit helper script. |
-| `scripts/decision_log_lint.py` | Kit helper script. |
-| `scripts/decision_queue.py` | Kit helper script. |
-| `scripts/enrichment_guard.py` | Kit helper script. |
-| `scripts/exposure_audit_lint.py` | Kit helper script. |
-| `scripts/field_audit_matrix.py` | Kit helper script. |
-| `scripts/handoff_lint.py` | Kit helper script. |
-| `scripts/hardware_buy_gate.py` | Kit helper script. |
-| `scripts/kb_lint.py` | Kit helper script. |
-| `scripts/local_ai_fit.py` | Kit helper script. |
-| `scripts/outage_readiness_check.py` | Kit helper script. |
-| `scripts/render_result_card.py` | Kit helper script. |
-| `scripts/replace_paid_app_scorecard.py` | Kit helper script. |
-| `scripts/result_layout_lint.py` | Kit helper script. |
-| `scripts/route_bookmark.py` | Kit helper script. |
-| `scripts/routine_gate.py` | Kit helper script. |
-| `scripts/scrub-check.sh` | Kit helper script. |
-| `scripts/solo_operator_scorecard.py` | Kit helper script. |
-| `scripts/sync_skills_index.py` | Kit helper script. |
-| `scripts/test_kit.sh` | Kit helper script. |
-| `scripts/verify_public_dataset.py` | Kit helper script. |
-| `scripts/xiao_local_ingest.py` | Kit helper script. |
+| `scripts/bom_8020_quote.py` | Build an 80/20 extrusion cut list, hardware count, and factory RFQ from a scanned part envelope. |
+| `scripts/briefing_lint.py` | Lint a briefing for a word budget and filler or meta openers. |
+| `scripts/build_bookmark_ledger.py` | Compile bookmark history, nightly sweeps, and sprint logs into one HTML and Markdown ledger. |
+| `scripts/build_zip.py` | Build one upload-ready ZIP per skill folder. |
+| `scripts/check_skills.py` | Lint skill frontmatter and fail on references to files that do not exist. |
+| `scripts/choose_delivery_target.py` | Pick Local Script, Single-File HTML, Claude Artifact, or Cloudflare Worker for a personal tool. |
+| `scripts/claim_lock.py` | Claim shared work with an exclusive lock file and an append-only ledger. |
+| `scripts/comment_audit.py` | Scan code comments for TODO/FIXME debt, commented-out code, and obvious narration. |
+| `scripts/commitment_lint.py` | Lint meeting commitment tables for owners, due dates, statuses, and overdue items. |
+| `scripts/deal_stack_calc.py` | Compute stacked deal cost, out-the-door price, and fake-sale comparisons. |
+| `scripts/decision_gate.py` | Lint a decision brief for one question, an explicit default, a reversibility tag, and low filler. |
+| `scripts/decision_log_append.py` | Append and summarize six-column show-your-work decision-log rows. |
+| `scripts/decision_log_lint.py` | Validate a six-column show-your-work decision-log table. |
+| `scripts/decision_queue.py` | Rank open decisions, enforce daily caps, and route low-impact reversible items. |
+| `scripts/enrichment_guard.py` | Gate enrichment API calls on personal-PII fields and a spend cap. |
+| `scripts/exposure_audit_lint.py` | Validate permission-first self-exposure and data-broker opt-out trackers. |
+| `scripts/field_audit_matrix.py` | Validate whole-field audit claims and render a contradiction and gap ledger. |
+| `scripts/handoff_lint.py` | Validate session handoff snapshots for required headings, a date, and no placeholders. |
+| `scripts/hardware_buy_gate.py` | Gate hardware buy-vs-wait calls on verified listings and resilience tier order. |
+| `scripts/kb_lint.py` | Lint local Markdown fact cards for citations, freshness, and duplicate topics. |
+| `scripts/local_ai_fit.py` | Recommend a local AI runtime and context ceiling from hardware-tier inputs. |
+| `scripts/outage_readiness_check.py` | Check offline power, Wi-Fi/DNS, home-node, and local-AI outage readiness. |
+| `scripts/render_result_card.py` | Generate picture-first chat cards and one-screen Page layouts from JSON. |
+| `scripts/replace_paid_app_scorecard.py` | Score whether a paid app is worth replacing with a short build or an open-source drop-in. |
+| `scripts/result_layout_lint.py` | Lint picture-first chat replies and one-screen Pages. |
+| `scripts/route_bookmark.py` | Route a bookmark to a stall and list overlapping local skills. |
+| `scripts/routine_gate.py` | Hash a probe and exit CHANGED, NO_CHANGE, or HALTED so an unchanged routine can stay silent. |
+| `scripts/scrub-check.sh` | Scan the kit for leak patterns and require a zero leak count. |
+| `scripts/solo_operator_scorecard.py` | Validate a 7-day solo-operator scorecard against the weekly kit guardrails. |
+| `scripts/sync_skills_index.py` | Rebuild skills/README.md and manifest.json from live skill frontmatter. |
+| `scripts/test_kit.sh` | Run the kit index sync, leak scan, script self-tests, and catalog invariants. |
+| `scripts/verify_public_dataset.py` | Validate public CSV or JSON datasets for schema, freshness, completeness, and duplicates. |
+| `scripts/xiao_local_ingest.py` | Pull a LAN camera snapshot and optionally send it to a local Ollama server. |
 
 ## Checks
 
