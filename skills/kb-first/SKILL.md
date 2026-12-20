@@ -32,7 +32,7 @@ Do not use when: the question is a send/pay/publish action, employer/work, or a 
 
 2. If the local hit is thin, missing, or stale (see Staleness), search (load `general-online-research` if it is installed). File a card the same turn under `<kb-facts>` (or update the stale card). Paid once, reused by the next bot.
 
-   **Create on first card.** If `<kb-root>` is missing, the bot that files the first card creates only what it needs, then writes the card. Do not create these folders in advance, and do not wait for a separate setup task.
+   **Create on first card.** If `<kb-root>`, `<kb-facts>`, or `<kb-misses>` is missing, the bot that files the first card creates only the missing folders, then writes the card. Do not create these folders in advance, and do not wait for a separate setup task.
 
    ```
    mkdir -p <kb-facts> <kb-misses>
@@ -88,4 +88,4 @@ A later bot answers the same org question from a non-stale card (source + date) 
 
 ## Install
 
-Add the skill to the team skill roster only after a re-check and the user's one-tap Approve. Do not create a second overlapping skill. Do not pre-create `<kb-root>`; the first filed card creates it.
+Add the skill to the team skill roster only after a re-check and the user's one-tap Approve. Do not create a second overlapping skill. Do not pre-create `<kb-root>`, `<kb-facts>`, or `<kb-misses>`; the first filed card creates any that are missing.
