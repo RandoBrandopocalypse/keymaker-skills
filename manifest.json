@@ -33,14 +33,14 @@
       "name": "bf-spoils-and-stacking",
       "path": "skills/bf-spoils-and-stacking/SKILL.md",
       "stall": "SM-MONEY",
-      "description": "Prioritize stacked, credit-eligible, urgent/exclusive, and uncategorized stealth deals for big-ticket hunts or budget stretches, celebrate the shopper with self-reward spoils, and print a verified Victory Receipt at the end."
+      "description": "Prioritize stacked, credit-eligible, urgent/exclusive, and uncategorized stealth deals for big-ticket hunts or budget stretches, celebrate the shopper with self-reward spoils, and print a verified savings receipt at the end."
     },
     {
       "slug": "bf-terminator-engine",
       "name": "bf-terminator-engine",
       "path": "skills/bf-terminator-engine/SKILL.md",
       "stall": "SM-MONEY",
-      "description": "Core Black Friday Terminator engine: cart/screenshot drop-in audit, stacked/credit/urgent/unlabeled-steal prioritization, live Fake-Sale Detector, Big-Ticket & Budget-Sweep modes, Spoils & Christmas-Saver Badass Receipt, Online - Local routes, Battle Plan Page, and 1-tap watches."
+      "description": "Core Black Friday deal-check engine: cart/screenshot drop-in audit, stacked/credit/urgent/unlabeled-steal prioritization, live Fake-Sale Detector, Big-Ticket & Budget-Sweep modes, Spoils and holiday savings receipt, Online - Local routes, Battle Plan Page, and 1-tap watches."
     },
     {
       "slug": "burn-down-funnel-public",

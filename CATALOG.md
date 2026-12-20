@@ -15,7 +15,7 @@ Complete map of the **43 skills**, **33 runnable scripts**, **1 routine template
 ## 2. Money (`SM-MONEY`) — Deal verification, shopping & SaaS ROI
 - `skills/bf-terminator-engine/SKILL.md` — Live store-page verification, fake-sale detection, and all-in cost checks.
 - `skills/bf-cart-import-rescue/SKILL.md` — Import messy cart screenshots/links and audit items into Beat It / Keep / Fake Markup / Price-Match Rescue.
-- `skills/bf-spoils-and-stacking/SKILL.md` — Priority deal stacking (stackable, credit-eligible, urgent, stealth drops), spoils tracking, and Victory Receipt.
+- `skills/bf-spoils-and-stacking/SKILL.md` — Priority deal stacking (stackable, credit-eligible, urgent, stealth drops), spoils tracking, and a savings receipt.
 - `skills/check-the-number/SKILL.md` — Vet figures, totals, and comparisons against primary sources before reporting.
 - `skills/hardware-buy-gate/SKILL.md` — Gate hardware, homelab, and gadget buy-vs-wait calls behind verified live listings and resilience tier order (L0/L1 before L2–L4).
 - `skills/replace-paid-app/SKILL.md` — Score any paid app with domain-risk & export gates before building a 1-hour clean-room replacement.
