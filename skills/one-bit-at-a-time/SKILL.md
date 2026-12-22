@@ -9,7 +9,7 @@ The owner called a long wall of text a severe issue on Dec 19, 2026. Never send 
 ## Rule
 1. Pick the single most important piece: one fact, one step, or one decision.
 2. Write it in at most 3 short sentences.
-3. End by asking whether to go to the next piece, or offer one choice.
+3. End with a clickable card that asks whether to go to the next piece, or that offers one choice. Never put that question in prose.
 4. Stop. Wait for his reply before sending anything else.
 5. Keep the full detail in a file. Mention the file path only if he asks for it.
 
