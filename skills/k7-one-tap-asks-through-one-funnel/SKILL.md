@@ -41,7 +41,7 @@ Append one line to the shared one-tap ask log with these fields: `id`, `bot`, `a
 - Any other ask: no 2-hour routine; keep carrying it until it closes.
 - Untouched high-stakes ask: re-send the same question and options.
 - Skipped or dismissed high-stakes ask: it stays open and comes back on the same 2-hour clock. Before re-sending, rethink the options. Add or change at least one option (for example a smaller step, a hold-off choice, or a different split), keep the typed answer on, and add 1 if the facts changed. Count it in `skips`.
-- Quiet hours: if a re-surface falls in the bot's quiet hours, hold it until they end, except for the core-rule exceptions.
+- Quiet hours: if a re-surface falls in the bot's quiet hours, hold it until they end. The only exceptions are the bot's own quiet-hour exceptions: family, emergencies, or money due within 48 hours.
 
 ### 4. What closes it
 - Only a real answer closes it: a tapped option, a typed answer, or a chat reply that clearly answers it. Set `status: answered`, record the answer and time, and delete the routine.
